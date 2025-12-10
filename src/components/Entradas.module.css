@@ -1,0 +1,113 @@
+*{
+    box-sizing: border-box;
+}
+#containerEntradas{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 0;
+    min-height: 100vh;
+    width: 99vw;
+}
+#mainEntradas{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-y: auto;
+    overflow-x: hidden;
+    justify-content: center;
+    width: 90%;
+    min-height: 100vh;
+    margin-left: 20%;
+}
+#topoEntradas{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    width: 75%;
+    margin-right: 10px;
+    gap: 10px;
+}
+#topoEntradas h1{
+    margin: 0;
+}
+#infoTotal{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-left: 475px;
+}
+#topoEntradas p{
+    border-radius: 5px;
+    padding: 10px;
+    
+    height: 40px;
+    font-weight: bold;
+}
+#entradasTotais{
+    background-color: rgb(255, 194, 27);
+}
+#custoTotalEntradas{
+    background-color: rgb(27, 167, 120);
+    width: 220px;
+}
+#formPesqEntradas{
+    box-shadow: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 78%;
+    margin-left: -10px;
+}
+#formPesqEntradas input[type="date"]{
+    outline: none;
+    padding: 10px;
+    border-radius: 0;
+    cursor: pointer;
+    width: 500px;
+    border: 1px solid #000;
+}
+#formPesqEntradas input[type="submit"]{
+    outline: none;
+    padding: 12px;
+    border-radius: 0;
+    cursor: pointer;
+    width: 200px;
+    border: none;
+}
+.divEntrada{
+    background-color: #e0e0e0;
+    border-radius: 5px;
+    padding: 10px;
+    width: 310px;
+}
+.topoEntrada{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    font-weight: bold;
+    align-items: center;
+}
+.totalEntrada{
+    background-color: rgb(27, 167, 120);
+    padding: 5px;
+    border-radius: 5px;
+}
+.produtoEntrada{
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+}
+#entradas{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 80%;
+    margin-left: 50px;
+}

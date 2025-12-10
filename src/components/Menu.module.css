@@ -1,0 +1,93 @@
+#menu{
+    background: linear-gradient(
+    to bottom,
+    #1b60bb,   /* topo bem claro */
+    #002880         /* parte de baixo levemente escura */
+  );
+    color: #fff;
+    height: 100vh;
+    width: 15%;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+#menu h1{
+    color: #fff;
+    margin-left: 7px;
+    cursor: pointer;
+}
+#menu div p{
+    color: #fff;
+}
+.opcMenu{
+    padding: 15px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-left: 5px;
+    margin-top: 12px;
+}
+.opcMenu a{
+    cursor: pointer;
+    color: #fff;
+    font-weight: 300;
+    text-decoration: none;
+}
+.opcMenu a:hover{
+    font-weight: 500;
+}
+.opcMenu img{
+    width: 22px;
+}
+#menuTxt{
+    color: #fff;
+    margin-left: 10px;
+}
+#btnSair{
+    margin-left: 5px;
+    text-align: center;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    color: #fff;
+    cursor: pointer;
+    width: 70px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 247px;
+    transition: all .2s linear;
+}
+#btnSair img{
+    width: 22px;
+    margin-bottom: 4px;
+}
+#btnSair:hover{
+    color: #bebebe;
+}
+#opcoesMain{
+    display: flex;
+    flex-direction: row;
+    width: 900px;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.btnMain{
+    width: 400px;
+    padding: 30px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    color: #fff;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}

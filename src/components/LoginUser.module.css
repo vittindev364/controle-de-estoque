@@ -1,0 +1,72 @@
+*{
+    box-sizing: border-box;
+}
+#containerLogin{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column !important;
+    justify-content: center;
+    align-items: center;
+    background-color: #d6d6d6;
+}
+form{
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 10px;
+    width: 18%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.808);
+}
+.campoBox{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2px;
+    width: 100%;
+}
+input[type="email"],input[type="password"],input[type="text"],input[type="number"]{
+    padding: 10px;
+    outline: none;
+    border: none;
+    background-color: #d6d6d6;
+    width: 100% !important;
+    border-radius: 5px;
+}
+input[type="submit"]{
+    border: none;
+    padding: 10px;
+    background-color: #1b60bb;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 5px;
+    width: 100%;
+    cursor: pointer;
+    transition: all .15s linear;
+}
+input[type="submit"]:hover{
+    background-color: rgb(22, 77, 150);
+}
+
+h2{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #686868;
+}
+p{
+    color: #313131;
+}
+#formFooter{
+    display: flex;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: center;
+}
+a{
+    color: #313131;
+    font-weight: bold;
+}

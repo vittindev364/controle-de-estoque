@@ -1,0 +1,54 @@
+#container{
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    height: 100vh;
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+#btnDiv{
+    display: flex;
+    flex-direction: row;
+    width: 90%;
+    margin-left: 15%;
+    gap: 50px;
+    padding: 50px;
+}
+#btnDiv button{
+    width: 100%;
+    cursor: pointer;
+    height: 50px;
+    outline: none;
+    border: none;
+    color: #fff;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    font-size: 16px;
+}
+#financeiro{
+    background-color: rgb(8, 114, 8);
+    transition:all .15s linear;
+}
+#financeiro:hover{
+    background-color: rgb(7, 94, 7);
+}
+#entradas{
+    background-color: rgb(228, 121, 0);
+    transition:all .15s linear;
+}
+#entradas:hover{
+    background-color: rgb(184, 103, 11);
+}
+#vendas{
+    background-color: rgb(218, 48, 48);
+    transition:all .15s linear;
+}
+#vendas:hover{
+    background-color: rgb(173, 37, 37);
+}
+#btnDiv button img{
+    width: 22px;
+}
